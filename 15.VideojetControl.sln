@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.10.35027.167
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "15.VideojetControl", "15.VideojetControl\15.VideojetControl.csproj", "{9474E28E-0259-4E55-BB30-9E42648426E0}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TestVideoJetClient", "TestVideoJetClient\TestVideoJetClient.csproj", "{333F474C-9219-4F0D-AA31-757BA4DBAD17}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{9474E28E-0259-4E55-BB30-9E42648426E0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9474E28E-0259-4E55-BB30-9E42648426E0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9474E28E-0259-4E55-BB30-9E42648426E0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9474E28E-0259-4E55-BB30-9E42648426E0}.Release|Any CPU.Build.0 = Release|Any CPU
+		{333F474C-9219-4F0D-AA31-757BA4DBAD17}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{333F474C-9219-4F0D-AA31-757BA4DBAD17}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{333F474C-9219-4F0D-AA31-757BA4DBAD17}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{333F474C-9219-4F0D-AA31-757BA4DBAD17}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {CF5D9D46-2119-4E78-B2F1-671F7F59891E}
+	EndGlobalSection
+EndGlobal

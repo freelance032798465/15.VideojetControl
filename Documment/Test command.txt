@@ -1,0 +1,15 @@
+Get status
+STS|3|0|Default 4 Line Text|4345|8253|<CR>
+
+Set status
+ACK<CR>
+ERR<CR>
+
+Get Job
+JBL|3|ApplesJob|OrangesJob|BananasJob|<CR>
+
+Get Field
+JFL|2|Field00|PriceField01|<CR>
+
+Get data
+JDL|2|Field00=Apples|PriceField01=$2.00|<CR>

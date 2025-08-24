@@ -1,0 +1,177 @@
+1.The Job Select Commands (SEL and SLA/SLI) 
+These commands cause the selection of a job on the printer. Values for variable fields may also be 
+specified. These commands are not available when Line Selection is enabled. Please see Line 
+Assignment below. 
+Syntax 
+SEL|<jobname>|<data>|…|<CR> 
+SLA|<jobname>|<fieldname>=<data>|…|<CR> 
+SLI|<jobname>|<allocation>|<fieldname>=<data>|…|<CR>
+Examples 
+»SEL|Default 4 Line Text|<CR> 
+«ACK<CR>
+Selects the job “Default 4 Line Text” without specifying any data for variable fields. 
+»SEL|Default 4 Line Text|First Field|Second Field|<CR> 
+«ACK<CR> 
+Selects the job “Default 4 Line Text” and sets the field “VarField00” to the value “First Field” and 
+the field “VarField01” to the value “Second Field”. 
+»SLA|Default 4 Line Text|<CR> 
+«ACK<CR> 
+Selects the job “Default 4 Line Text” without specifying any data for variable fields. 
+»SLA|Default 4 Line Text|Line 1=First Line|Line 4=Fourth Line|<CR> 
+«ACK<CR> 
+Selects the job “Default 4 Line Text” and sets the field “Line 1” to the value “First Line” and the 
+field “Line 4” to the value “Fourth Line”. 
+»SLA|DateTest|OffsetDate=-010/002/00| <CR> 
+«ACK<CR> 
+Selects the job “DateTest” and sets the field “OffsetDate” to be two months minus ten days after 
+its reference date. 
+»SLA|DateTest|AbsoluteDate=24/05/2003| <CR> 
+«ACK<CR> 
+Selects the job “DateTest” and sets the field “AbsoluteDate” to the 24th of May 2003. 
+»SLI|Default 4 Line Text|1500|<CR> 
+«2<CR> 
+Selects the job “Default 4 Line Text” with an allocation of 1500 prints and without specifying any 
+data for variable fields. An id e.g. 2 is returned. 
+»SLI|Default 4 Line Text|3000|Line 1= First Line|Line 4=Fourth Line|<CR> 
+«3<CR> 
+Selects the job “Default 4 Line Text” with an allocation of 3000 and sets the field “Line 1” to the 
+value “First Line” and the field “Line 4” to the value “Fourth Line”. An id e.g. 3 is returned
+
+2.The Print Command (PRN) 
+This command causes the currently selected job to be printed once. 
+Syntax 
+PRN<CR>
+Examples 
+»PRN<CR> 
+«ACK<CR> 
+The current job was successfully printed.
+
+3.The Get State Request (GST) 
+This request retrieves various state values from the printer. 
+Syntax 
+GST<CR>
+Return Values
+STS|<overallstate>|<errorstate>|<currentjob>|<batchcount>|<totalcount>|<CR>
+overallstate 
+ The overall state of the printer, as described for the SST command. 
+errorstate 
+ The error condition of the printer. This will be one of the following: 
+0 No errors 
+1 Warnings present 
+2 Faults present 
+currentjob
+The job selected in the printer. This will be empty if no job is selected. 
+batchcount 
+The printer’s batch count. 
+totalcount 
+The printer’s total count. 
+Examples 
+»GST<CR> 
+«STS|3|0|Default 4 Line Text|4345|8253|<CR> 
+The printer is running, there are no errors present, the currently selected job is “Default 4 Line 
+Text”, the batch count is 4345 and the total count is 8253. 
+»GST<CR> 
+«STS|4|2||0|8253|<CR> 
+The printer is offline with a fault, there is no job selected, the batch count is 0 and the total count 
+is 8253.
+
+4.The Set State Command (SST) 
+This command attempts to set the overall state of the printer. 
+Syntax 
+SST|<desiredstate>|<CR>
+Details 
+The SST command attempts to set the overall state. Valid values for desiredstate are: 
+0 Shut down 
+1 Starting up 
+2 Shutting down 
+3 Running 
+4 Offline
+Examples 
+»SST|1|<CR> 
+«ACK<CR> 
+Starts up the printer 
+»SST|0|<CR> 
+«ERR<CR>
+
+5.The Get All Faults Command (GFT) 
+This command lists all current faults in the printer. 
+Syntax 
+GFT<CR> 
+Return Values
+FLT|<count>|[<nnnn>|<clearable>|<title>|]<CR>
+Details 
+count The total number of faults. 
+nnnn The error number (the 4 digit “E” number as displayed on the printer message area) 
+clearable Indicates if the fault is clearable 
+0. Not Clearable 
+1. Clearable 
+title The textual title of the fault as displayed on the printer message area.
+Examples 
+»GFT<CR>
+«FLT|3|5308|0|Printhead 1 - Printhead Disconnected|5307|0|Printhead 1 - No 
+Cartridge|1005|0|Print Limit Exceeded|<CR>
+
+6.The Get All Warnings (GWN) 
+This command lists all current warnings in the printer. 
+Syntax 
+GWN<CR>
+Return Values
+WRN|<count>|[<nnnn>|<clearable>|<title>|]<CR>
+Details 
+count The total number of warnings. 
+nnnn The error number (the 4 digit “E” number as displayed on the printer message area) 
+clearable Indicates if the warning is clearable 
+0. Not Clearable 
+1. Clearable 
+title The textual title of the warning as displayed on the printer message area.
+Examples 
+»GWN<CR> 
+«WRN|0|<CR>
+
+7.The Get Job List Command (GJL) 
+Syntax 
+GJL<CR> 
+Return Values
+JBL|<count>|[<jobname>|]<CR>
+Details 
+count The total number of jobs. 
+jobname The name of the job.
+Examples 
+»GJL<CR> 
+«JBL|3|ApplesJob|OrangesJob|BananasJob|<CR>
+
+8.The Get Job Fields Command (GJF) 
+Syntax 
+GJF|<jobname>|<CR>
+Return Values
+JFL|<count>|[<fieldname>|]<CR>
+Details 
+count The total number of fields in the job. 
+fieldnameThe name of the job field.
+Examples 
+»GJF|OrangesJob|<CR> 
+«JFL|2|Field00|PriceField01|<CR>
+
+9.The Get Current Job Data Command (GJD) 
+Syntax 
+GJD<CR> 
+Return Values
+JDL|<count>|[<fieldname>=<value>|]<CR>
+Details 
+count The total number of fields in the job. 
+fieldname The name of the job field. 
+value The value of the job field. 
+Examples 
+»GJD<CR> 
+«JDL|2|Field00=Apples|PriceField01=$2.00|<CR>
+
+10.The Get Time and Date Command (GTD) 
+Syntax 
+GTD<CR> 
+Return Values
+TAD|DD/MM/YYYY HH:MM:SS|<CR>
+Details 
+The GTD command gets the current date and time of the printer. 
+Examples 
+»GTD<CR> 
+«TAD|09/05/2011 10:00:00|<CR>

@@ -1,0 +1,17 @@
+D:\Server Svn\Freelance\15.VideojetControl\15.VideojetControl\bin\Debug\15.VideojetControl.exe.config
+D:\Server Svn\Freelance\15.VideojetControl\15.VideojetControl\bin\Debug\15.VideojetControl.exe
+D:\Server Svn\Freelance\15.VideojetControl\15.VideojetControl\bin\Debug\15.VideojetControl.pdb
+D:\Server Svn\Freelance\15.VideojetControl\15.VideojetControl\obj\Debug\15.VideojetControl.csproj.AssemblyReference.cache
+D:\Server Svn\Freelance\15.VideojetControl\15.VideojetControl\obj\Debug\_15.VideojetControl.Form1.resources
+D:\Server Svn\Freelance\15.VideojetControl\15.VideojetControl\obj\Debug\_15.VideojetControl.Properties.Resources.resources
+D:\Server Svn\Freelance\15.VideojetControl\15.VideojetControl\obj\Debug\15.VideojetControl.csproj.GenerateResource.cache
+D:\Server Svn\Freelance\15.VideojetControl\15.VideojetControl\obj\Debug\15.VideojetControl.csproj.CoreCompileInputs.cache
+D:\Server Svn\Freelance\15.VideojetControl\15.VideojetControl\obj\Debug\15.VideojetControl.exe
+D:\Server Svn\Freelance\15.VideojetControl\15.VideojetControl\obj\Debug\15.VideojetControl.pdb
+D:\Server Svn\Freelance\15.VideojetControl\15.VideojetControl\obj\Debug\_15.VideojetControl.Log.resources
+D:\Server Svn\Freelance\15.VideojetControl\15.VideojetControl\obj\Debug\_15.VideojetControl.FormJob.resources
+D:\Server Svn\Freelance\15.VideojetControl\15.VideojetControl\obj\Debug\_15.VideojetControl.FormStatus.resources
+D:\Server Svn\Freelance\15.VideojetControl\15.VideojetControl\obj\Debug\_15.VideojetControl.FormSetting.resources
+D:\Server Svn\Freelance\15.VideojetControl\15.VideojetControl\obj\Debug\_15.VideojetControl.FormWeb.resources
+D:\Server Svn\Freelance\15.VideojetControl\15.VideojetControl\obj\Debug\_15.VideojetControl.FormState.resources
+D:\Server Svn\Freelance\15.VideojetControl\15.VideojetControl\obj\Debug\_15.VideojetControl.FormTemplate.resources

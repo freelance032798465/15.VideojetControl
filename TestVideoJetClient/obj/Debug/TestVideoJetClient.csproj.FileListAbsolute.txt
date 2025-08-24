@@ -1,0 +1,7 @@
+D:\Server Svn\Freelance\15.VideojetControl\TestVideoJetClient\obj\Debug\TestVideoJetClient.csproj.AssemblyReference.cache
+D:\Server Svn\Freelance\15.VideojetControl\TestVideoJetClient\obj\Debug\TestVideoJetClient.csproj.CoreCompileInputs.cache
+D:\Server Svn\Freelance\15.VideojetControl\TestVideoJetClient\bin\Debug\TestVideoJetClient.exe.config
+D:\Server Svn\Freelance\15.VideojetControl\TestVideoJetClient\bin\Debug\TestVideoJetClient.exe
+D:\Server Svn\Freelance\15.VideojetControl\TestVideoJetClient\bin\Debug\TestVideoJetClient.pdb
+D:\Server Svn\Freelance\15.VideojetControl\TestVideoJetClient\obj\Debug\TestVideoJetClient.exe
+D:\Server Svn\Freelance\15.VideojetControl\TestVideoJetClient\obj\Debug\TestVideoJetClient.pdb
